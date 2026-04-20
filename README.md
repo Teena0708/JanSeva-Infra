@@ -1,7 +1,7 @@
 # JANSEVA-INFRA
 ## Civic Issue Reporting System
 
-A comprehensive web application for citizens to report civic issues, track their status, and for authorities to manage and resolve them. Built with modern web technologies for offline-first functionality, real-time updates, and AI-powered priority assessment.
+It comprehensive web application for citizens to report civic issues, track their status, and for authorities to manage and resolve them. Built with modern web technologies for offline-first functionality, real-time updates, and AI-powered priority assessment.
 
 ## 🚀 Tech Stack
 
